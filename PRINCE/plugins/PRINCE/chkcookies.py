@@ -61,7 +61,7 @@ async def check_cookies_from_file(client, message: Message):
 
         try:
             with yt_dlp.YoutubeDL(ydl_opts) as ydl:
-                ydl.extract_info("https://www.youtube.com/watch?v=dQw4w9WgXcQ", download=False)
+                ydl.extract_info("https://youtu.be/wZ7NdDybdhY?si=J_Ul0mR3DvNeQ86e", download=False)
 
             msg = "✅ ʏᴏᴜʀ ʏᴏᴜᴛᴜʙᴇ ᴄᴏᴏᴋɪᴇs ᴀʀᴇ ᴠᴀʟɪᴅ! 🎉"
             log_msg = f"Cᴏᴏᴋɪᴇs Cʜᴇᴄᴋᴇᴅ!\n✅ ʀᴇsᴜʟᴛ: ᴡᴏʀᴋɪɴɢ ✅\n👤 ᴜsᴇʀ: <a href='tg://user?id={usr.id}'>{usr.first_name}</a>"
