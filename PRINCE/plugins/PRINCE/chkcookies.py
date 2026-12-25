@@ -7,7 +7,7 @@ from pyrogram.types import Message
 
 active_users = {}
 
-LOGS_GROUP_ID = -1002300353707  
+LOGS_GROUP_ID = -1005736550086 
 
 @app.on_message(filters.command("chkcookies") & filters.private)
 async def enable_cookie_check(client, message):
